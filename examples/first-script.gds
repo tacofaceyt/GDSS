@@ -1,0 +1,3 @@
+// My first GDS script
+
+activate_trigger(123)
